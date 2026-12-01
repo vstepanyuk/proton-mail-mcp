@@ -1,0 +1,7 @@
+/target
+/skills/
+/bridge.toml
+/.bridge.toml
+/*.pem
+/*.crt
+/*.key

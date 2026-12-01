@@ -1,0 +1,16 @@
+username = "you@proton.me"
+password = "bridge-generated-password"
+certificate = "bridge-cert.pem"
+
+# Match the account settings shown in Proton Mail Bridge.
+imap_port = 1143
+smtp_port = 1025
+imap_security = "starttls"
+smtp_security = "starttls"
+
+# Optional. Defaults to username. Use a sending address enabled in Bridge.
+# from = "alias@proton.me"
+
+# Optional attachment limits in bytes.
+# max_attachment_bytes = 5242880
+# max_attachment_message_bytes = 33554432

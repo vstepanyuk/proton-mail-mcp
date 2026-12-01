@@ -1,0 +1,66 @@
+From: Example Billing <billing@example.test>
+To: customer@example.test
+Subject: Local attachment fixture
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="fixture-mixed"
+
+--fixture-mixed
+Content-Type: multipart/alternative; boundary="fixture-alternative"
+
+--fixture-alternative
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+The invoice and notes are attached.
+
+--fixture-alternative
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+<p>The invoice and notes are attached.</p>
+
+--fixture-alternative--
+
+--fixture-mixed
+Content-Type: multipart/mixed; boundary="fixture-nested"
+
+--fixture-nested
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="invoice.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjQKMSAwIG9iago8PCAvVHlwZSAvQ2F0YWxvZyAvUGFnZXMgMiAwIFIgPj4KZW5kb2Jq
+CjIgMCBvYmoKPDwgL1R5cGUgL1BhZ2VzIC9LaWRzIFszIDAgUl0gL0NvdW50IDEgPj4KZW5kb2Jq
+CjMgMCBvYmoKPDwgL1R5cGUgL1BhZ2UgL1BhcmVudCAyIDAgUiAvTWVkaWFCb3ggWzAgMCA2MTIg
+NzkyXSAvUmVzb3VyY2VzIDw8IC9Gb250IDw8IC9GMSA0IDAgUiA+PiA+PiAvQ29udGVudHMgNSAw
+IFIgPj4KZW5kb2JqCjQgMCBvYmoKPDwgL1R5cGUgL0ZvbnQgL1N1YnR5cGUgL1R5cGUxIC9CYXNl
+Rm9udCAvSGVsdmV0aWNhIC9FbmNvZGluZyAvV2luQW5zaUVuY29kaW5nID4+CmVuZG9iago1IDAg
+b2JqCjw8IC9MZW5ndGggMTIxID4+CnN0cmVhbQpCVCAvRjEgMjYgVGYgNjQgNzEwIFRkIChJTlZP
+SUNFKSBUaiAvRjEgMTUgVGYgMCAtMzYgVGQgKEludm9pY2UgSU5WLTIwMjYtMDA0MikgVGogMCAt
+MjUgVGQgKFRvdGFsIGR1ZTogRVVSIDEyMy40NSkgVGogRVQKZW5kc3RyZWFtCmVuZG9iagp4cmVm
+CjAgNgowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwMDkgMDAwMDAgbiAKMDAwMDAwMDA1OCAw
+MDAwMCBuIAowMDAwMDAwMTE1IDAwMDAwIG4gCjAwMDAwMDAyNDEgMDAwMDAgbiAKMDAwMDAwMDMz
+OCAwMDAwMCBuIAp0cmFpbGVyCjw8IC9TaXplIDYgL1Jvb3QgMSAwIFIgPj4Kc3RhcnR4cmVmCjUw
+OQolJUVPRgo=
+
+--fixture-nested
+Content-Type: text/plain; charset="iso-8859-1"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+Content-Disposition: attachment; filename="notes.txt"
+
+Caf=E9 billing notes
+
+--fixture-nested--
+
+--fixture-mixed
+Content-Type: application/octet-stream
+Content-Transfer-Encoding: base64
+MIME-Version: 1.0
+Content-Disposition: attachment
+
+AAH/
+
+--fixture-mixed--
